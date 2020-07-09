@@ -12,6 +12,7 @@ fokus pada proyek dengan meminimalkan penulisan kode yang diperlukan.
 2. File Codeigniter terdapat file dan struktur seperti dibawah ini
 
 ![2](https://user-images.githubusercontent.com/62320683/87044911-673d4780-c221-11ea-9a20-641e7a94d7c3.PNG)
+
 3. selanjutnya membuat database didalam localhot/phpmyadmin, karena pada pembuatan login form ini harus mempunyai database.Buat database dengan nama yang diinginkan dan buat datanya seperti dibawah ini. 
 ![database](https://user-images.githubusercontent.com/62320683/87045920-a7e99080-c222-11ea-9686-1428d04f5484.PNG)
 4. Setelah membuat database, kita harus menghubungkan database yang sudah dibuat ke dalam file database.php yang ada di file config dalam CI4. Isikan seperti kode dibawah ini. 
